@@ -124,6 +124,8 @@
     color: var(--black);
 }
 
+
+
 .leaders__descriprion--large {
     font-size: clamp(1rem, 0.9235rem + 0.3265vw, 1.25rem);
 }
