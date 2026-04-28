@@ -1,0 +1,152 @@
+.hero {
+    padding: clamp(1.25rem, 0.676rem + 2.449vw, 3.125rem) 0 50px;
+}
+
+.hero__title {
+    margin: 0 auto;
+    max-width: 700px;
+    font-weight: 600;
+    font-size: clamp(2rem, 1.6173rem + 1.6327vw, 3.25rem);
+    line-height: 100%;
+    text-align: center;
+    color: var(--black);
+    margin-bottom: 24px;
+}
+
+.hero__text {
+    margin: 0 auto;
+    max-width: 580px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 140%;
+    text-align: center;
+    color: var(--black);
+    margin-bottom: 32px;
+}
+
+.hero__img {
+    width: 100%;
+    border-radius:clamp(2rem, 1.8469rem + 0.6531vw, 2.5rem);
+    margin-bottom: 32px;
+}
+
+.hero__list {
+    display: flex;
+    gap: clamp(0.75rem, 0.4247rem + 1.3878vw, 1.8125rem);
+    margin-bottom:18px;
+}
+
+.hero__item {
+    flex: 1;
+    border-radius: 24px;
+    padding: 16px 24px;
+    background: var(--white);
+    text-align: center;
+}
+
+.hero__price {
+    font-weight: 700;
+    font-size: clamp(1.75rem, 1.6735rem + 0.3265vw, 2rem);
+    text-transform: capitalize;
+    color: var(--pink);
+    margin-bottom: 8px;
+}
+
+.hero__descr {
+    font-weight: 500;
+    font-size: 16px;
+    color: var(--black);
+}
+
+.hero__attention {
+    display: flex;
+    border-radius: 16px;
+    padding: 8px 8px 8px 24px;
+    background: var(--yellow);
+
+}
+
+.hero__attention-title {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    font-style: italic;
+    font-weight: 800;
+    font-size: 40px;
+    line-height: 130%;
+    color: var(--black);
+}
+
+.hero__attention-title::after {
+    content: "";
+    width: 100%;
+    height: 2px;
+    background-color: var(--black);
+    margin: 0 40px;
+
+}
+
+.hero__attention-right {
+    border-radius: 12px;
+    padding: 12px;
+    background: var(--black);
+    max-width: 506px;
+}
+
+.hero__attention-text {
+    font-weight: 500;
+    font-size: clamp(0.875rem, 0.8367rem + 0.1633vw, 1rem);
+    line-height: 130%;
+    text-align: right;
+    color: var(--white);
+}
+
+@media (max-width: 768px) {
+
+    .hero__list {
+        flex-direction: column;
+    }
+
+    .hero__attention {
+
+        flex-direction: column;
+    }
+
+    .steps__list {
+        flex-direction: column;
+    }
+
+    .hero__attention-title::after {
+        display: none;
+
+    }
+
+    .hero__attention-text {
+
+        text-align: center;
+
+    }
+
+    .hero__attention-title {
+
+        justify-content: center;
+        margin-bottom: 19px;
+
+    }
+
+    .hero__attention-right {
+
+        max-width: 100%;
+    }
+
+    .hero__attention {
+        padding: 8px;
+
+    }
+
+        .hero__list {
+       
+            margin-bottom: 32px;
+        }
+
+}
